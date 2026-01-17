@@ -1,0 +1,6 @@
+# Exclude data directories
+etc-pihole
+
+# Include compose file
+!docker-compose.yml
+
